@@ -7,6 +7,7 @@
 ## 구성
 
 - `detect_ev_fire.py`: 화재/연기 감지 실행 스크립트
+- `detect_ev_fire_realtime.py`: Intel RealSense 카메라 실시간 감지 스크립트
 - `weights/best.pt`: 감지에 사용하는 YOLO 모델 가중치
 - `ev_fire_video.mp4`: 기본 입력 영상
 - `requirements.txt`: 필요한 Python 패키지 목록
@@ -39,6 +40,22 @@ python detect_ev_fire.py --device cpu
 - 결과 저장 위치: `runs/detect_ev_fire/`
 
 실행이 끝나면 감지 박스가 그려진 결과 영상이 `runs/detect_ev_fire/` 폴더에 저장됩니다.
+
+## RealSense 실시간 실행
+
+Intel RealSense 카메라를 연결한 뒤 다음 명령으로 실시간 화재/연기 감지를 실행합니다.
+
+```bash
+python detect_ev_fire_realtime.py --device cpu
+```
+
+기본 컬러 스트림 설정은 `640x480`, `30 FPS`입니다. 필요하면 다음처럼 변경할 수 있습니다.
+
+```bash
+python detect_ev_fire_realtime.py --width 1280 --height 720 --fps 30 --device cpu
+```
+
+미리보기 창에서 `q` 또는 `Esc`를 누르면 종료됩니다.
 
 ## 다른 입력 사용
 
