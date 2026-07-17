@@ -1,0 +1,7 @@
+numpy<2
+matplotlib>=3.8
+opencv-python>=4.8,<4.12
+pyparsing>=3
+torch==2.6.0+cpu
+torchvision==0.21.0+cpu
+ultralytics>=8.2
