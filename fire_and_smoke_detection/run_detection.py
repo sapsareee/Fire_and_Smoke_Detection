@@ -14,7 +14,7 @@ def parse_args():
     )
     parser.add_argument(
         "--source",
-        default="samples/demo.mp4",
+        default="samples/ev_fire_video.mp4",
         help="Image, video, directory, camera index, or stream URL.",
     )
     parser.add_argument(
